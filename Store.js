@@ -1,0 +1,27 @@
+// import { configureStore } from "@reduxjs/toolkit";
+// import todoReducer from "./todoSlice"
+
+// const Store=configureStore({
+//     reducer:{
+//         todo:todoReducer,
+//     }
+// })
+// export default Store;
+// // store.js
+// import counterReducer from "./counterSlice"
+// import { configureStore } from "@reduxjs/toolkit"
+
+//  const store = configureStore({
+//     reducer: {
+//         counter: counterReducer
+
+//     }
+//  })
+
+//  export default store
+import { createStore } from "redux";
+import todoReducer from "./reducer";
+
+const store = createStore(todoReducer);
+
+export default store;
